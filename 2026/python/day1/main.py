@@ -1,5 +1,4 @@
-from heapq import heapify, heappop, heappush
-from math import prod
+from heapq import heappop, heappush
 from collections import defaultdict
 
 def read_input(path: str) -> list[str]:
